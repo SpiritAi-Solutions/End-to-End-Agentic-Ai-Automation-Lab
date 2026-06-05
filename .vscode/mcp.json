@@ -1,0 +1,26 @@
+{
+	"servers": {
+		"my-mcp-server-2dedc350": {
+			"type": "stdio",
+			"command": "/home/user/.local/bin/uv",
+			"args": [
+				"run",
+				"/home/user/My-Projects/End-to-End-Agentic-Ai-Automation-Lab/11.5-Advanced-MCP-ownMCPs/00-Locla-mcp-Server/00-basics-server/main.py"
+			]
+		},
+		"my-mcp-server-expense": {
+			"type": "stdio",
+			"command": "/home/user/.local/bin/uv",
+			"args": [
+				"run",
+				"/home/user/My-Projects/End-to-End-Agentic-Ai-Automation-Lab/11.5-Advanced-MCP-ownMCPs/00-Locla-mcp-Server/01-adv-expence-tracker-server/main.py",
+			]
+		},
+		
+		"cloud-expense-server": {
+			"type": "sse",
+			"url": "https://gtr-mcp-expense.fastmcp.app/mcp"
+    	}
+	},
+	"inputs": []
+}
